@@ -1,4 +1,4 @@
-* **Programmer interface:** the level CS types work.
+* **Programmer interface:** the level computer scientist types work.
 
 * **Designer interface:** the level researchers work. You can design the layout and program responses in the DSL (domain specific language). 
 
