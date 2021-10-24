@@ -1,1 +1,1 @@
- TBD
+Project Open is a joint effort between researchers at the University of North Carolina at Chapel Hill and the University at Buffalo, aimed at improving in-person expressive communication for adults who use AAC. Funding is provided by a grant from the National Institute on Disability, Independent Living, and Rehabilitation Research. 
