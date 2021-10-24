@@ -5,6 +5,8 @@ The OS-DPI will provide for multiple (a) physical access modes, (b) content arra
 ## Interface Models
 
 All aspects of the OS-DPI will be fully accessible and open-source. Researchers and designers are expected to mostly interact with the OS-DPI through the Designer Interface and use of declarative programming. Computer scientists and professionals with similar skills will have access to all underlying code through the programmer interface. Finally, working end-user interfaces will be created to support field testing of new designs to inform future development efforts.
+
+
  
  
 
