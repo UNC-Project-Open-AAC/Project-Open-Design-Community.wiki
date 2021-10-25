@@ -4,8 +4,6 @@ This space will provide access to working models, source code, and early documen
 
 [About Project Open](https://github.com/cldsatunc/ProjectOpen/wiki/About-Project-Openhttps://github.com/cldsatunc/ProjectOpen/wiki/About-Project-Open)
 
-[Commitment to Accessibility](https://github.com/cldsatunc/ProjectOpen/wiki/Commitment-to-Accessibilityhttps://github.com/cldsatunc/ProjectOpen/wiki/Commitment-to-Accessibility)
-
 [Open-Source Design and Programmer Interface (OS-DPI)](https://github.com/cldsatunc/ProjectOpen/wiki/Open-Source-Design-and-Programmer-Interface-(OS-DPI))
 
 [Terminology](https://github.com/cldsatunc/ProjectOpen/wiki/Terminology)
