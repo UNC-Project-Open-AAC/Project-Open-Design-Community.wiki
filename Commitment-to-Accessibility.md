@@ -1,1 +1,0 @@
-The OS-DPI will be built from the ground up to be a fully accessible development environment. The Project Open Design Community members are encouraged to report any accessibility challenges using the available web-based tools. 
