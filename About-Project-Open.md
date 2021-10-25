@@ -6,4 +6,4 @@ The Research Track will produce a (a) catalog of the problems individuals with C
 
 
 
-The Development Track will produce an Open-Source Design and Programmer Interface (OS-DPI). 
+The Development Track will produce an [Open-Source Design and Programmer Interface (OS-DPI)](https://github.com/cldsatunc/ProjectOpen/wiki/Open-Source-Design-and-Programmer-Interface-(OS-DPI)v). 
