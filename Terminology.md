@@ -1,3 +1,6 @@
+
+Running list of terms that are being used or proposed for the OS-DPI: 
+
 * **Programmer interface:** the level computer scientist types work.
 
 * **Designer interface:** the level researchers work. You can design the layout and program responses in the DSL (domain specific language). 
