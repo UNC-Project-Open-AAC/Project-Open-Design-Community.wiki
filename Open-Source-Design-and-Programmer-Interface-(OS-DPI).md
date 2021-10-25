@@ -8,7 +8,7 @@ All aspects of the OS-DPI will be fully accessible and open-source. Researchers 
 
 ## Current Prototypes and Demonstration Videos
 
-[Prototype of Designer Interface](https://gb.cs.unc.edu/~gb/tmp/PO5/build/ )
+[Prototype of Designer Interface](https://gb.cs.unc.edu/~gb/tmp/PO5/build/)
 
 
  
