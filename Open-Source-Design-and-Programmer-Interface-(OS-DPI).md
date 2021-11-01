@@ -8,14 +8,6 @@ All aspects of the OS-DPI will be fully accessible and open-source. Researchers 
 
 ## Prototypes and Demos
 
-# Project Open AAC Prototype
-
-We are building an experimental system to enable AAC researchers to construct
-AAC device prototypes for research. The dream is a declarative system that runs
-in modern browsers.
-
-## Demonstrations
-
 You can see a few simple and rough demos of the current capabilities by
 following these links:
 
