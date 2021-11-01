@@ -8,7 +8,33 @@ All aspects of the OS-DPI will be fully accessible and open-source. Researchers 
 
 ## Prototypes and Demos
 
-Coming soon.
- 
+# Project Open AAC Prototype
 
+We are building an experimental system to enable AAC researchers to construct
+AAC device prototypes for research. The dream is a declarative system that runs
+in modern browsers.
+
+## Demonstrations
+
+You can see a few simple and rough demos of the current capabilities by
+following these links:
+
+- <a href="https://unc-project-open-aac.github.io/OS-DPI/#36">Single words</a>
+- <a href="https://unc-project-open-aac.github.io/OS-DPI/#60">Single words with
+  morphs</a>
+- <a href="https://unc-project-open-aac.github.io/OS-DPI/#vsd">Visual Scene
+  Display</a>
+- <a href="https://unc-project-open-aac.github.io/OS-DPI/#contact">Contact-like
+  utterance-based system</a>
+
+In these demos you can switch between the developer mode and full-screen
+user-interface pressing the "d" except while in a text input.
+
+The Layout tab allows modifying the visual design. The Actions tab allows
+modifying the response of the system to user inputs. The Access tab will
+eventually allow programming different access modes. The Content tab will
+eventually allow importing content from spreadsheets.
+
+Your changes will be persisted locally in your browser but are not saved
+externally.
 
