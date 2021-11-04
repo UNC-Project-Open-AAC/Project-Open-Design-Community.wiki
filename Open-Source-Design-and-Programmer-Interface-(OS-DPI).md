@@ -19,6 +19,8 @@ following these links:
 - <a href="https://unc-project-open-aac.github.io/OS-DPI/#contact">Contact-like
   utterance-based system</a>
 
+**Note: these are known to not work in Safari**. We are developing in Google Chrome.
+
 In these demos you can switch between the developer mode and full-screen
 user-interface pressing the "d" except while in a text input.
 
