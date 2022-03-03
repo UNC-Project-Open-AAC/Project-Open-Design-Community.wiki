@@ -8,16 +8,15 @@ All aspects of the OS-DPI will be fully accessible and open-source. Researchers 
 
 ## Prototypes and Demos
 
-You can see a few simple and rough demos of the current capabilities by
-following these links:
+Example UIs currently being updated after major code changes. Please check back.
 
-- <a href="https://unc-project-open-aac.github.io/OS-DPI/#36">Single words</a>
-- <a href="https://unc-project-open-aac.github.io/OS-DPI/#60">Single words with
-  morphs</a>
-- <a href="https://unc-project-open-aac.github.io/OS-DPI/#vsd">Visual Scene
-  Display</a>
-- <a href="https://unc-project-open-aac.github.io/OS-DPI/#contact">Contact-like
-  utterance-based system</a>
+- Single word
+- Single words with
+  morphs
+- Visual Scene
+  Display
+- Contact-like
+  utterance-based system
 
 **Note: these are known to not work in Safari**. We are developing in Google Chrome.
 
